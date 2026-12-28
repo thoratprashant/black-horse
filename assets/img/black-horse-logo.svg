@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 700 525" role="img" aria-labelledby="logoTitle">
+<title id="logoTitle">Black Horse PASK PVT LTD</title>
+<defs>
+  <linearGradient id="coat" x1="0" y1="0" x2="0.78" y2="1">
+    <stop offset="0" stop-color="#161b1e"/><stop offset=".43" stop-color="#050607"/><stop offset=".72" stop-color="#20262a"/><stop offset="1" stop-color="#050506"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2=".35">
+    <stop offset="0" stop-color="#8e5114"/><stop offset=".34" stop-color="#e4b955"/><stop offset=".53" stop-color="#fff0a5"/><stop offset=".75" stop-color="#c49037"/><stop offset="1" stop-color="#82501a"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8f989d"/><stop offset=".6" stop-color="#465059"/><stop offset="1" stop-color="#111416"/>
+  </linearGradient>
+</defs>
+<g id="horse" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Flowing tail -->
+  <path fill="#080a0b" d="M277 180 C247 173 226 193 203 194 C180 195 164 171 139 169 C116 165 95 177 78 184 C105 178 106 184 111 188 C95 194 73 199 57 211 C87 204 95 206 104 207 C85 216 65 225 51 244 C77 232 84 237 94 238 C70 249 60 263 49 278 C70 261 83 262 96 259 C72 280 77 300 89 309 C81 291 98 280 110 277 C102 291 105 306 120 315 C113 300 120 289 135 284 C145 278 160 273 175 260 C166 275 158 278 149 282 C180 275 197 252 216 234 C237 217 250 207 270 212 Z"/>
+  <g fill="none" stroke="#a67a37" stroke-width="1.7" opacity=".9">
+    <path d="M249 192 C218 195 198 220 170 201 C145 183 127 171 103 183"/>
+    <path d="M225 204 C194 234 164 209 142 213 C118 217 105 242 79 249"/>
+    <path d="M217 218 C188 258 151 250 126 268 C115 275 109 286 112 295"/>
+    <path d="M193 200 C160 201 151 185 128 184"/>
+  </g>
+  <!-- Dramatic windswept mane -->
+  <path fill="#08090a" d="M556 96 C541 75 511 64 476 67 C448 62 438 55 414 55 C432 65 438 68 451 74 C418 67 398 70 376 63 C390 75 409 83 418 85 C386 83 370 92 350 78 C364 100 390 106 399 106 C369 102 349 112 320 102 C336 124 363 128 379 124 C352 139 328 136 307 127 C321 150 344 157 371 150 C354 163 326 172 297 151 C316 183 349 183 377 170 C361 189 333 193 316 191 C345 210 378 201 401 182 C385 208 364 221 344 229 C387 225 407 200 429 171 C464 134 504 101 556 96 Z"/>
+  <g fill="none" stroke="#b48641" stroke-width="1.65" opacity=".85">
+    <path d="M539 88 C503 78 471 75 450 66"/>
+    <path d="M521 86 C478 80 443 99 411 93 C394 90 379 86 369 82"/>
+    <path d="M508 91 C474 86 447 101 421 117 C392 135 369 140 345 132"/>
+    <path d="M490 99 C461 105 440 124 415 143 C389 163 356 175 329 163"/>
+    <path d="M462 112 C430 138 412 161 382 177 C370 184 352 190 339 190"/>
+  </g>
+  <!-- Far hind leg -->
+  <path fill="#070809" stroke="#191c1d" stroke-width="1.5" d="M336 266 C323 283 299 300 270 312 C255 319 250 328 241 340 L214 366 L198 373 L192 367 L205 356 L222 340 L239 316 C255 292 270 281 282 256 Z"/>
+  <!-- Far foreleg -->
+  <path fill="url(#coat)" stroke="#111516" stroke-width="2" d="M490 233 C510 238 534 244 557 247 C568 248 577 256 580 268 L591 291 L606 311 C610 318 603 323 603 328 L614 343 L616 357 C606 357 591 351 585 347 L585 334 L591 325 C585 313 578 299 572 288 L560 269 C540 270 513 265 494 263 Z"/>
+  <path fill="none" stroke="url(#gold)" stroke-width="2.5" d="M516 254 Q542 258 557 253 Q571 252 575 268 L590 300 M588 334 L606 340"/>
+  <!-- Near hind leg -->
+  <path fill="url(#coat)" stroke="#101314" stroke-width="2.2" d="M303 247 C296 269 272 287 250 291 C236 292 223 303 214 314 L187 337 C181 342 176 352 174 359 L161 369 L153 380 C143 382 135 376 137 368 L143 354 L154 347 L166 342 C181 325 187 309 193 294 C199 278 215 268 234 262 L257 235 Z"/>
+  <path fill="none" stroke="url(#gold)" stroke-width="2.8" d="M245 276 C223 282 213 294 201 309 L175 343 Q169 354 158 359"/>
+  <path fill="none" stroke="#545a5e" stroke-width="2" d="M145 355 L159 367 M140 367 L148 375"/>
+  <!-- Body and upright neck, with head -->
+  <path fill="url(#coat)" stroke="#0a0b0b" stroke-width="2.3" d="M210 247 C221 218 225 191 246 177 C269 160 295 166 322 175 C350 185 380 184 400 173 C414 157 433 136 457 116 C478 100 513 91 537 89 C540 80 548 75 558 70 L555 90 L569 77 L566 96 C570 100 572 105 578 112 C587 122 593 139 598 148 L605 167 C610 174 607 184 598 189 C594 196 581 198 573 190 C568 181 557 171 549 164 C536 159 525 151 522 143 C509 162 512 185 522 206 C533 230 525 253 506 267 C485 282 465 283 442 278 C414 274 390 275 361 281 C332 285 306 280 286 272 C259 276 236 268 210 247 Z"/>
+  <!-- Sculpted musculature and gleam -->
+  <path fill="url(#shine)" opacity=".78" d="M232 238 C239 202 261 182 288 176 C279 192 272 210 277 223 C283 243 278 261 268 269 C248 269 235 258 232 238 Z"/>
+  <path fill="#0a0b0b" d="M291 187 C311 185 334 201 361 193 C378 190 394 185 402 182 C396 208 404 236 421 257 C388 272 343 273 317 261 C299 253 291 229 294 213 Q303 198 291 187Z"/>
+  <path fill="url(#shine)" opacity=".8" d="M402 186 C419 163 440 139 469 119 C482 110 507 101 531 98 C512 113 500 131 492 151 C481 182 481 217 460 238 C445 228 429 210 414 201 C409 197 405 191 402 186 Z"/>
+  <path fill="#1d2327" d="M494 171 C495 191 514 211 513 227 C511 244 500 256 487 260 C472 264 456 255 450 246 C469 237 486 210 494 171Z"/>
+  <path fill="none" stroke="url(#gold)" stroke-width="3" d="M216 248 C228 209 236 192 262 178 C279 166 297 168 321 178 M295 186 C284 202 286 222 294 235 C303 252 318 263 342 270 M399 253 C385 239 383 213 395 193 C415 153 449 106 519 94"/>
+  <path fill="none" stroke="#a8b0b3" stroke-width="2.5" opacity=".85" d="M420 180 C439 146 469 121 513 103 M412 198 C426 205 441 223 448 235 M491 190 C502 213 501 229 494 239"/>
+  <path fill="none" stroke="#724b22" stroke-width="1.7" d="M350 219 C372 226 389 224 399 218 M320 264 C351 276 375 275 400 266"/>
+  <!-- Head modelling -->
+  <path fill="#2e3335" d="M547 103 C554 98 565 103 572 114 C581 127 584 140 596 156 L599 170 C591 174 585 172 578 165 C565 156 550 148 544 135 C540 123 542 109 547 103Z"/>
+  <path fill="none" stroke="url(#gold)" stroke-width="2.1" d="M546 105 C534 125 540 145 557 155 M572 113 C581 125 583 142 596 155 M575 177 Q588 184 596 175"/>
+  <path fill="#a6a7a0" d="M559 115 Q566 109 573 118 Q565 123 559 115Z"/>
+  <path fill="#08090a" d="M561 115 Q566 111 569 117 Q565 120 561 115Z"/>
+  <ellipse fill="#eee2a4" cx="563.8" cy="114.8" rx="1.2" ry="1"/>
+  <path fill="#08090a" d="M591 168 Q600 160 602 169 Q602 175 595 176 Q591 173 591 168Z"/>
+  <path fill="none" stroke="#a9a9a5" stroke-width="1.4" d="M593 171 Q597 165 600 170 M550 92 L557 77 M565 93 L569 84"/>
+  <!-- Near foreleg -->
+  <path fill="url(#coat)" stroke="#0a0b0b" stroke-width="2" d="M450 240 C467 250 484 263 498 275 C510 281 516 291 515 300 C514 309 505 316 497 323 L474 343 C470 348 465 347 459 343 L428 336 C425 331 429 326 437 323 L449 323 L465 327 L487 303 C487 295 480 291 470 288 C453 283 430 275 424 263 C420 252 433 239 450 240 Z"/>
+  <path fill="none" stroke="url(#gold)" stroke-width="2.4" d="M438 250 C449 255 468 269 486 279 Q500 283 504 292 M504 305 Q491 320 474 334 M438 327 L448 331"/>
+  <path fill="none" stroke="#656f72" stroke-width="2" d="M433 259 C449 269 473 278 486 283 M435 328 L443 334"/>
+</g>
+
+<path class="logo-gold-line" d="M118 373 Q356 271 583 373 Q356 306 118 383 Z" fill="url(#gold)" transform="translate(0 12)"/>
+<g class="logo-wordmark">
+<path d="M112 385 Q348 308 594 385 Q353 330 112 385Z" fill="#08090a" transform="translate(0 10)"/>
+<g fill="#08090a" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+<text x="350" y="449" font-size="75" font-weight="bold" textLength="650" lengthAdjust="spacingAndGlyphs">BLACK HORSE</text>
+<text x="350" y="488" font-size="28" font-weight="bold" letter-spacing="6">PASK PVT LTD</text>
+</g>
+<path d="M142 480 H190 L200 485 L190 490 Z M558 480 H510 L500 485 L510 490 Z" fill="url(#gold)"/>
+<path d="M190 507 H325 L350 498 L375 507 H510 L375 510 L350 519 L325 510 Z" fill="url(#gold)"/>
+<path d="M350 502 L358 510 L350 518 L342 510 Z" fill="#0a0b0b"/>
+</g>
+</svg>
